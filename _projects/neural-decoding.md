@@ -1,4 +1,5 @@
 ---
+summary: "Kalman filter, RTS smoother and PSID decoders for movement from primate motor-cortex recordings (coursework)."
 institution: "USC - EE 675 Neural Engineering"
 category: "Research"
 metric: "R² 0.48"

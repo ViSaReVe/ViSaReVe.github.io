@@ -3,4 +3,10 @@ layout: default
 title: Writing
 permalink: /posts/
 ---
-<div class="shell writing-index"><header class="article-header"><a class="back-link" href="{{ '/' | relative_url }}">← Home</a><p class="eyebrow">Notes from the work</p><h1>Writing</h1><p class="article-subtitle">Research notes, practical guides, and things worth sharing.</p></header><div class="writing-grid">{% for post in site.posts %}{% include writing-card.html post=post %}{% endfor %}</div><p class="rss-note">Follow along with <a href="{{ '/feed.xml' | relative_url }}">RSS ↗</a></p></div>
+<article class="article">
+  <header class="article-header"><h1>Writing</h1><p class="article-subtitle">Research notes and technical write-ups.</p></header>
+  <ul class="post-list">
+    {% for post in site.posts %}<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  <p class="more-link"><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></p>
+</article>

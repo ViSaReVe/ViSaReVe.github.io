@@ -1,19 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-{% include head.html %}
-<body class="home" data-about-url="{{ '/about/' | relative_url }}">
-  <div class="hero shell" id="top">
-    {% include header.html hero=true %}
-    {% include signal-banner.html %}
-    <div class="hero-copy">
-      <p class="eyebrow">Signals · systems · research</p>
-      <h1>Vi Sa Re Ve</h1>
-      <p class="hero-role">ML &amp; signal-processing engineer</p>
-      <p class="hero-name">Vidya Sagar Reddy Venna</p>
-    </div>
-    <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pause banner animation" hidden><span class="motion-icon" aria-hidden="true">Ⅱ</span> <span class="motion-label">Pause motion</span></button>
-  </div>
-  <main id="main" class="shell home-main">{{ content }}</main>
-  {% include footer.html %}
-</body>
-</html>
+---
+layout: default
+---
+{{ content }}

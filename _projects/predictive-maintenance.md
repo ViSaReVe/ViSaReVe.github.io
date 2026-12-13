@@ -1,4 +1,5 @@
 ---
+summary: "Remaining-useful-life and bearing-fault models on sensor time series, served with FastAPI, MLflow and Docker."
 institution: "Personal Project"
 category: "MLOps"
 metric: "RMSE 16.80 · PR-AUC 0.9998"

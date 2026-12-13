@@ -1,4 +1,5 @@
 ---
+summary: "Automated EMG onset detection and per-repetition biomarkers across seven shoulder muscles for an NIH-funded clinical study."
 institution: "USC COOR Lab"
 category: "Signal ML"
 metric: "7 muscles"

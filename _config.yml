@@ -1,8 +1,8 @@
 # Site settings
-title: "Vi Sa Re Ve"
-brand_name: "Vi Sa Re Ve"
-description: "Vidya Sagar Reddy Venna (Vi Sa Re Ve), ML engineer working on biosignals, neural decoding, and time-series ML. Graduated MS ECE (ML & Data Science) at USC, May 2026. Currently on post-completion OPT."
-tagline: "ML & Signal-Processing Engineer"
+title: "Vidya Sagar Reddy Venna"
+brand_name: "Vidya Sagar Reddy Venna"
+description: "Vidya Sagar Reddy Venna, machine learning and signal processing engineer working on biosignals, neural decoding and sensor ML. M.S. ECE (Machine Learning & Data Science), USC, 2026."
+tagline: "Machine Learning & Signal Processing Engineer"
 url: "https://visareve.github.io"
 baseurl: ""
 

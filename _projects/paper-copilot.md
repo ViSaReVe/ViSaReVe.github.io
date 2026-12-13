@@ -1,4 +1,5 @@
 ---
+summary: "Offline literature-review assistant that answers with paper and page citations; retrieval evaluated on 59 hand-reviewed questions."
 institution: "Personal Project"
 category: "LLM / RAG"
 metric: "0.88 Doc-Hit@5"

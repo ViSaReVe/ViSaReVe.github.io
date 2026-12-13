@@ -1,4 +1,5 @@
 ---
+summary: "Phonation-mode classification in singing with HuBERT, wav2vec2 and wavelet features."
 institution: "Personal Project"
 category: "Audio ML"
 tags: ["Audio Processing", "Self-Supervised Learning", "HuBERT"]

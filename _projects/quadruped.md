@@ -1,4 +1,5 @@
 ---
+summary: "C++ firmware for a four-servo team prototype testing timed vibration on granular terrain; the result was a documented null."
 institution: "USC - EE 599"
 category: "Robotics"
 github: "https://github.com/ViSaReVe/timed-vibration-granular-locomotion"

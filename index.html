@@ -1,46 +1,90 @@
 ---
 layout: home
 ---
-<section class="panel intro" id="about" aria-labelledby="intro-title">
-  <div class="personal-seal" aria-hidden="true"><span>FROM SIGNAL TO SYSTEM</span><b>v.</b><span>LOS ANGELES, CA</span></div>
-  <div class="intro-copy">
-    <h2 id="intro-title">Hey, I’m Visare.</h2>
-    <p>I’m an <strong>ML engineer</strong> working with signals from muscles, brains, and sensors.</p>
-    <p>I build end-to-end systems, from raw neural and biosignal streams to training, evaluation, and model serving.</p>
-    <p>I care about work that’s measurable, reproducible, and shipped.</p>
-  </div>
-  <div class="affiliations">
-    <div class="affiliation now"><span class="status-label">Now</span><div class="affiliation-links"><span>Algomash (Oct 2026 - Present)</span><span class="separator">·</span><a href="https://sites.usc.edu/coorlab/"><img src="{{ '/assets/img/logos/coor-usc.png' | relative_url }}" width="24" height="24" alt="">USC COOR Lab (Jul 2025 - Present)</a><span class="separator">·</span><a href="#contact">Searching for full-time ML roles</a></div></div>
-    <div class="affiliation"><span class="status-label">Previously</span><div class="affiliation-links"><a href="https://www.isi.edu"><img src="{{ '/assets/img/logos/usc-isi.png' | relative_url }}" width="24" height="24" alt="">USC ISI / Alexandria (ended Sep 2026)</a><span class="separator">·</span><a href="https://www.brainsightai.com"><img src="{{ '/assets/img/logos/brainsightai.png' | relative_url }}" width="24" height="24" alt="">BrainSightAI</a><span class="separator">·</span><a href="https://www.linkedin.com/company/hma-lab-iiits/"><img src="{{ '/assets/img/logos/hmal-iiit.png' | relative_url }}" width="24" height="24" alt="">HMA Lab, IIIT Sri City</a></div></div>
-  </div>
-  <p class="highlights-intro">A few things I’m proud of:</p>
-  <ul class="highlights">
-    <li><span aria-hidden="true">📄</span><span>Published <a href="{{ '/about/#publications' | relative_url }}">three IEEE papers</a> on classifying daily activities from muscle signals (two in Rome, one in the US), carrying each one from problem statement to publication.</span></li>
-    <li><span aria-hidden="true">🧪</span><span>Ran the two-year collection behind <a href="https://www.kaggle.com/datasets/anishturlapaty/emaha-db4">EMAHA-DB4</a>–<a href="https://www.kaggle.com/datasets/anishturlapaty/emaha-db7">DB7</a>: recruited and recorded 70 subjects, then released all four datasets publicly on Kaggle and Harvard Dataverse for other labs to build on.</span></li>
-    <li><span aria-hidden="true">🐛</span><span>Found and fixed a <a href="https://github.com/cupy/cupy/pull/10139">signal-processing bug in CuPy</a> (<code>bilinear</code> was quietly sensitive to leading zeros) plus <a href="https://github.com/cupy/cupy/pull/10138">a missing API doc</a>; both merged upstream.</span></li>
-    <li><span aria-hidden="true">🔍</span><span>Caught a denoising failure at BrainSightAI that SNR and RMSE both passed, visible only on rendered FA maps, and changed the production default on that evidence.</span></li>
+<section class="intro" id="about">
+  <h1>{{ site.author.name }}</h1>
+  <p class="role">Machine Learning &amp; Signal Processing Engineer</p>
+  <p class="location">Los Angeles, CA</p>
+  <ul class="links">
+    <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+    <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+    <li><a href="https://linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>
+    <li><a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Google Scholar</a></li>
+    <li><a href="{{ '/assets/pdf/Vidya_Sagar_Venna_Resume.pdf' | relative_url }}">Résumé (PDF)</a></li>
   </ul>
-  {% include social-links.html %}
 </section>
 
-<section class="panel" id="projects" aria-labelledby="work-title">
-  <div class="section-heading"><div><p class="eyebrow">A collection of experiments</p><h2 id="work-title">Selected work</h2></div><span class="section-index" aria-hidden="true">01 / 06</span></div>
-  <p class="section-description">Things I’ve built, measured, and learned from.</p>
-  <div class="project-grid">
-    {% assign projects = site.projects | sort: 'order' %}
-    {% for project in projects %}{% include project-card.html project=project %}{% endfor %}
+<section class="section" aria-labelledby="about-title">
+  <h2 id="about-title">About</h2>
+  <p>I am a machine learning engineer working on biosignals and sensor data, including surface EMG, neural recordings and diffusion MRI. My work covers data collection, signal-processing pipelines, statistical modeling and evaluation.</p>
+  <p>I completed an M.S. in Electrical and Computer Engineering (Machine Learning &amp; Data Science) at the University of Southern California in May 2026, and I am open to full-time roles in signal processing, biosignals and sensor machine learning.</p>
+</section>
+
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <h2 id="experience-title">Experience</h2>
+  {% for exp in site.data.experience %}
+  <div class="entry">
+    <div class="entry-head"><h3>{% if exp.url %}<a href="{{ exp.url }}">{{ exp.organization }}</a>{% else %}{{ exp.organization }}{% endif %}</h3><span class="entry-date">{{ exp.period }}</span></div>
+    <p class="entry-sub">{{ exp.role }}{% if exp.location %} · {{ exp.location }}{% endif %}</p>
+    {% if exp.highlights %}<ul>{% for h in exp.highlights %}<li>{{ h }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section" id="education" aria-labelledby="education-title">
+  <h2 id="education-title">Education</h2>
+  <div class="entry">
+    <div class="entry-head"><h3>University of Southern California</h3><span class="entry-date">Aug 2024 - May 2026</span></div>
+    <p class="entry-sub">M.S., Electrical &amp; Computer Engineering (Machine Learning &amp; Data Science)</p>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><h3>Indian Institute of Information Technology, Sri City</h3><span class="entry-date">Aug 2020 - May 2024</span></div>
+    <p class="entry-sub">B.Tech (Honours), Electronics &amp; Communication Engineering</p>
+    <p class="entry-meta">Selected coursework: DSP, Statistical Signal Processing, Pattern Recognition, Embedded Systems</p>
   </div>
 </section>
 
-<section class="panel" id="writing" aria-labelledby="writing-title">
-  <div class="section-heading"><div><p class="eyebrow">Notes from the work</p><h2 id="writing-title">Writing</h2></div><a class="small-link" href="{{ '/posts/' | relative_url }}">All posts ↗</a></div>
-  <p class="section-description">Research notes, practical guides, and things worth sharing.</p>
-  <div class="writing-grid">{% for post in site.posts limit:2 %}{% include writing-card.html post=post %}{% endfor %}</div>
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <h2 id="projects-title">Projects</h2>
+  {% assign projects = site.projects | sort: 'order' %}
+  {% for project in projects %}
+  <div class="entry">
+    <div class="entry-head"><h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3><span class="entry-date">{{ project.year }}</span></div>
+    <p>{{ project.summary | default: project.description }}</p>
+    <p class="entry-meta">{{ project.institution }}{% if project.metric %} · {{ project.metric }}{% endif %}{% if project.github %} · <a href="{{ project.github }}">Code</a>{% endif %}</p>
+  </div>
+  {% endfor %}
 </section>
 
-<section class="panel contact-panel" id="contact" aria-labelledby="contact-title">
-  <p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s make something useful.</h2>
-  <p>Open to full-time ML / signal-processing roles for 2026, especially sensor ML, neurotechnology, and ML infrastructure.</p>
-  <a class="contact-email" href="mailto:{{ site.author.email }}">{{ site.author.email }} <span aria-hidden="true">↗</span></a>
-  <div class="contact-other"><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="https://linkedin.com/in/{{ site.author.linkedin }}">LinkedIn ↗</a><a href="https://scholar.google.com/citations?user={{ site.author.scholar }}">Scholar ↗</a><a href="{{ '/assets/pdf/Vidya_Sagar_Venna_Resume.pdf' | relative_url }}">Résumé ↗</a></div>
+<section class="section" id="open-source" aria-labelledby="oss-title">
+  <h2 id="oss-title">Open Source</h2>
+  <div class="entry">
+    <div class="entry-head"><h3><a href="https://github.com/cupy/cupy">CuPy</a></h3><span class="entry-date">Merged Aug 2026</span></div>
+    <p>Fixed <code>bilinear</code> leading-zero handling (<a href="https://github.com/cupy/cupy/pull/10139">#10139</a>); documented <code>sliding_window_view</code> (<a href="https://github.com/cupy/cupy/pull/10138">#10138</a>).</p>
+  </div>
+</section>
+
+<section class="section" id="publications" aria-labelledby="publications-title">
+  <h2 id="publications-title">Publications</h2>
+  {% for pub in site.data.publications %}
+  <div class="entry">
+    <h3 class="entry-title">{% if pub.link %}<a href="{{ pub.link }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    <p class="entry-meta">{{ pub.authors | replace: 'V. Sagar', '<strong>V. Sagar</strong>' }} · {{ pub.venue }}</p>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <h2 id="skills-title">Skills</h2>
+  <dl class="skills">
+    {% for group in site.data.skills %}<dt>{{ group.group }}</dt><dd>{{ group.items | join: ', ' }}</dd>{% endfor %}
+  </dl>
+</section>
+
+<section class="section" id="writing" aria-labelledby="writing-title">
+  <h2 id="writing-title">Writing</h2>
+  <ul class="post-list">
+    {% for post in site.posts limit:4 %}<li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
+  </ul>
+  <a class="more-link" href="{{ '/posts/' | relative_url }}">All writing →</a>
 </section>

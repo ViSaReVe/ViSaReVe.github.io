@@ -89,7 +89,7 @@ The last lecture units, terrain adaptation on deformable and rough terrain, were
 
 My team took that message literally. Our project asked whether timed vibration (fluidizing the sand during leg swing, letting it compact during stance) could improve locomotion efficiency on granular media. Ten weeks, biweekly checkpoints, a bead testbed, current sensing, and a final report written like a conference paper.
 
-The result was a null: cost of transport went from 50 to 77 once we honestly accounted for the vibration motors' power draw. I've written the full story separately: [the deep dive is here](/2026/09/26/timed-vibration-granular-locomotion/). What the semester gave me for that project wasn't the idea, it was the habits: keep a predicted-vs-measured table, report the null instead of hiding it. **Be wrong in public, carefully.**
+The result was a null: cost of transport went from 50 to 77 once we honestly accounted for the vibration motors' power draw. I've written the full story separately: [the deep dive is here](/posts/timed-vibration-granular-locomotion/). What the semester gave me for that project wasn't the idea, it was the habits: keep a predicted-vs-measured table, report the null instead of hiding it. **Be wrong in public, carefully.**
 
 ## What stuck
 
@@ -107,4 +107,4 @@ A year later, here's what I actually kept:
 
 ---
 
-*The quadruped from Labs 1–2 and the final project now lives on [my projects page](/projects/quadruped/), with photos and video from the bead testbed. The full project writeup (hypothesis, firmware, and the honest null result) is [here](/2026/09/26/timed-vibration-granular-locomotion/).*
+*The quadruped from Labs 1–2 and the final project now lives on [my projects page](/projects/quadruped/), with photos and video from the bead testbed. The full project writeup (hypothesis, firmware, and the honest null result) is [here](/posts/timed-vibration-granular-locomotion/).*

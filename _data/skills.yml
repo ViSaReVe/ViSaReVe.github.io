@@ -1,60 +1,8 @@
-- group: "Languages"
-  items:
-    - Python
-    - C (ESP-IDF)
-    - C++
-    - SQL
-    - MATLAB
-    - JavaScript
+- group: "Languages & tools"
+  items: [Python, C++, MATLAB, SciPy, PyTorch, scikit-learn, Docker]
 
-- group: "ML & AI"
-  items:
-    - PyTorch
-    - scikit-learn
-    - XGBoost
-    - ONNX
-    - ONNX Runtime
-    - OpenCV
-    - Hugging Face
+- group: "Modeling"
+  items: [Kalman filtering, PSID, CNNs, BiLSTMs, SVMs, Mixed-effects models, Cross-validation]
 
-- group: "LLM & Retrieval"
-  items:
-    - ChromaDB
-    - Neo4j
-    - Hybrid retrieval (RRF)
-    - Sentence transformers
-    - Ollama (local inference)
-
-- group: "Signals & Time-Series"
-  items:
-    - Surface EMG
-    - TKEO onset detection
-    - Kalman / PSID
-    - Wavelets
-    - Mixed-effects models
-    - Bootstrap CIs
-
-- group: "Systems & MLOps"
-  items:
-    - Docker
-    - FastAPI
-    - GitHub Actions
-    - pytest
-    - MLflow
-    - Weights & Biases
-    - NVIDIA Triton
-    - CuPy
-    - Git
-    - Linux
-
-- group: "Cloud & Data"
-  items:
-    - Azure
-
-- group: "Biomedical & Neuroimaging"
-  items:
-    - BIDS
-    - FSL
-    - sEMG processing
-    - Motion capture
-    - HIPAA compliance
+- group: "Signal processing"
+  items: [Surface EMG, Digital filtering, TKEO onset detection, MVIC normalization, MFCCs, Log-mel spectrograms]
